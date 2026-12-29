@@ -1,0 +1,309 @@
+{
+ "origem": "https://frotas.localiza.com",
+ "capturado_em": "2026-12-29",
+ "paginas": [
+  {
+   "url": "https://frotas.localiza.com/",
+   "arquivo": "index.html",
+   "titulo": "Localiza Gestão de Frotas | Gestão de Frotas para empresas",
+   "estilos": "_estilos/index.css",
+   "capturado_em": "2026-12-29T15:15:15.408Z",
+   "largura_da_janela": 2560,
+   "bytes": 50106
+  },
+  {
+   "url": "https://frotas.localiza.com/blog",
+   "arquivo": "blog.html",
+   "titulo": "Blog | Localiza Gestão de Frotas",
+   "estilos": "_estilos/blog.css",
+   "capturado_em": "2026-12-29T15:18:38.210Z",
+   "largura_da_janela": 2560,
+   "bytes": 33260
+  },
+  {
+   "url": "https://frotas.localiza.com/como-funciona",
+   "arquivo": "como-funciona.html",
+   "titulo": "Terceirização de frotas: o que é, como funciona e benefícios",
+   "estilos": "_estilos/como-funciona.css",
+   "capturado_em": "2026-12-29T15:15:59.454Z",
+   "largura_da_janela": 2560,
+   "bytes": 27674
+  },
+  {
+   "url": "https://frotas.localiza.com/empresas",
+   "arquivo": "empresas.html",
+   "titulo": "Localiza Empresas | Soluções de mobilidade para sua empresa",
+   "estilos": "_estilos/empresas.css",
+   "capturado_em": "2026-12-29T15:18:07.643Z",
+   "largura_da_janela": 2560,
+   "bytes": 48457
+  },
+  {
+   "url": "https://frotas.localiza.com/fale-conosco",
+   "arquivo": "fale-conosco.html",
+   "titulo": "Preencha o formulário que entraremos em contato | Localiza Gestão de Frotas",
+   "estilos": "_estilos/fale-conosco.css",
+   "capturado_em": "2026-12-29T15:17:53.621Z",
+   "largura_da_janela": 2560,
+   "bytes": 18514
+  },
+  {
+   "url": "https://frotas.localiza.com/gestao-de-frotas",
+   "arquivo": "gestao-de-frotas.html",
+   "titulo": "Localiza para Empresas | Gestão e Terceirização da Frota",
+   "estilos": "_estilos/gestao-de-frotas.css",
+   "capturado_em": "2026-12-29T15:18:00.565Z",
+   "largura_da_janela": 2560,
+   "bytes": 28356
+  },
+  {
+   "url": "https://frotas.localiza.com/login",
+   "arquivo": "login.html",
+   "titulo": "Localiza Empresas | Login",
+   "estilos": "_estilos/login.css",
+   "capturado_em": "2026-12-29T15:15:42.358Z",
+   "largura_da_janela": 2560,
+   "bytes": 10450
+  },
+  {
+   "url": "https://frotas.localiza.com/porque-a-localiza",
+   "arquivo": "porque-a-localiza.html",
+   "titulo": "Por que terceirizar frota de carros | Localiza Gestão de Frotas",
+   "estilos": "_estilos/porque-a-localiza.css",
+   "capturado_em": "2026-12-29T15:16:42.050Z",
+   "largura_da_janela": 2560,
+   "bytes": 25499
+  },
+  {
+   "url": "https://frotas.localiza.com/sistemas-de-gestao",
+   "arquivo": "sistemas-de-gestao.html",
+   "titulo": "Sistemas de Gestão",
+   "estilos": "_estilos/sistemas-de-gestao.css",
+   "capturado_em": "2026-12-29T15:16:35.477Z",
+   "largura_da_janela": 2560,
+   "bytes": 32657
+  },
+  {
+   "url": "https://frotas.localiza.com/sofit",
+   "arquivo": "sofit.html",
+   "titulo": "Sofit | Localiza Gestão de Frotas",
+   "estilos": "_estilos/sofit.css",
+   "capturado_em": "2026-12-29T15:17:40.904Z",
+   "largura_da_janela": 2560,
+   "bytes": 26389
+  },
+  {
+   "url": "https://frotas.localiza.com/sustentabilidade",
+   "arquivo": "sustentabilidade.html",
+   "titulo": "Programa de Sustentabilidade | Localiza Gestão de Frotas",
+   "estilos": "_estilos/sustentabilidade.css",
+   "capturado_em": "2026-12-29T15:16:48.318Z",
+   "largura_da_janela": 2560,
+   "bytes": 23117
+  },
+  {
+   "url": "https://frotas.localiza.com/vantagens-de-terceirizar",
+   "arquivo": "vantagens-de-terceirizar.html",
+   "titulo": "Vantagens de terceirizar a frota | Localiza Gestão de Frotas",
+   "estilos": "_estilos/vantagens-de-terceirizar.css",
+   "capturado_em": "2026-12-29T15:15:52.479Z",
+   "largura_da_janela": 2560,
+   "bytes": 34474
+  },
+  {
+   "url": "https://frotas.localiza.com/veiculos-eletricos",
+   "arquivo": "veiculos-eletricos.html",
+   "titulo": "Veículos Elétricos | Localiza Gestão de Frotas",
+   "estilos": "_estilos/veiculos-eletricos.css",
+   "capturado_em": "2026-12-29T15:17:47.207Z",
+   "largura_da_janela": 2560,
+   "bytes": 24455
+  },
+  {
+   "url": "https://frotas.localiza.com/veiculos-especiais",
+   "arquivo": "veiculos-especiais.html",
+   "titulo": "Veículos Especiais | Localiza Gestão de Frotas",
+   "estilos": "_estilos/veiculos-especiais.css",
+   "capturado_em": "2026-12-29T15:17:02.173Z",
+   "largura_da_janela": 2560,
+   "bytes": 31851
+  },
+  {
+   "url": "https://frotas.localiza.com/veiculos-pesados",
+   "arquivo": "veiculos-pesados.html",
+   "titulo": "Veículos Pesados | Localiza Gestão de Frotas",
+   "estilos": "_estilos/veiculos-pesados.css",
+   "capturado_em": "2026-12-29T15:16:55.052Z",
+   "largura_da_janela": 2560,
+   "bytes": 31524
+  },
+  {
+   "url": "https://frotas.localiza.com/blog/web-stories",
+   "arquivo": "blog/web-stories.html",
+   "titulo": "Web Stories | Localiza Gestão de Frotas",
+   "estilos": "_estilos/blog/web-stories.css",
+   "capturado_em": "2026-12-29T15:18:44.393Z",
+   "largura_da_janela": 2560,
+   "bytes": 23606
+  },
+  {
+   "url": "https://frotas.localiza.com/sistemas-de-gestao/consultoria",
+   "arquivo": "sistemas-de-gestao/consultoria.html",
+   "titulo": "Consultoria | Localiza Gestão de Frotas",
+   "estilos": "_estilos/sistemas-de-gestao/consultoria.css",
+   "capturado_em": "2026-12-29T15:19:32.587Z",
+   "largura_da_janela": 2560,
+   "bytes": 21367
+  },
+  {
+   "url": "https://frotas.localiza.com/sistemas-de-gestao/faturamento-eletronico",
+   "arquivo": "sistemas-de-gestao/faturamento-eletronico.html",
+   "titulo": "Faturamento Eletrônico | Localiza Gestão de Frotas",
+   "estilos": "_estilos/sistemas-de-gestao/faturamento-eletronico.css",
+   "capturado_em": "2026-12-29T15:19:38.800Z",
+   "largura_da_janela": 2560,
+   "bytes": 19719
+  },
+  {
+   "url": "https://frotas.localiza.com/sistemas-de-gestao/meu-carro",
+   "arquivo": "sistemas-de-gestao/meu-carro.html",
+   "titulo": "Àrea do condutor | Localiza Gestão de Frotas",
+   "estilos": "_estilos/sistemas-de-gestao/meu-carro.css",
+   "capturado_em": "2026-12-29T15:19:26.482Z",
+   "largura_da_janela": 2560,
+   "bytes": 21020
+  },
+  {
+   "url": "https://frotas.localiza.com/sistemas-de-gestao/multas",
+   "arquivo": "sistemas-de-gestao/multas.html",
+   "titulo": "Multas | Localiza Gestão de Frotas",
+   "estilos": "_estilos/sistemas-de-gestao/multas.css",
+   "capturado_em": "2026-12-29T15:19:45.018Z",
+   "largura_da_janela": 2560,
+   "bytes": 19692
+  },
+  {
+   "url": "https://frotas.localiza.com/sistemas-de-gestao/my-fleet",
+   "arquivo": "sistemas-de-gestao/my-fleet.html",
+   "titulo": "My Fleet | Localiza Gestão de Frotas",
+   "estilos": "_estilos/sistemas-de-gestao/my-fleet.css",
+   "capturado_em": "2026-12-29T15:18:50.756Z",
+   "largura_da_janela": 2560,
+   "bytes": 22018
+  },
+  {
+   "url": "https://frotas.localiza.com/sistemas-de-gestao/telemetria",
+   "arquivo": "sistemas-de-gestao/telemetria.html",
+   "titulo": "Telemetria | Localiza Gestão de Frotas",
+   "estilos": "_estilos/sistemas-de-gestao/telemetria.css",
+   "capturado_em": "2026-12-29T15:18:56.969Z",
+   "largura_da_janela": 2560,
+   "bytes": 21215
+  }
+ ],
+ "menus": [
+  {
+   "rotulo": "Como funciona",
+   "links": [
+    {
+     "texto": "Vantagens",
+     "href": "vantagens-de-terceirizar.html"
+    },
+    {
+     "texto": "Sistemas de gestão",
+     "href": "sistemas-de-gestao.html"
+    },
+    {
+     "texto": "Categorias de veículos",
+     "href": "index.html#categorias"
+    },
+    {
+     "texto": "Como funciona (visão geral)",
+     "href": "como-funciona.html"
+    }
+   ]
+  },
+  {
+   "rotulo": "Conteúdo",
+   "links": [
+    {
+     "texto": "Blog",
+     "href": "blog.html"
+    },
+    {
+     "texto": "Sobre a Localiza",
+     "href": "porque-a-localiza.html"
+    },
+    {
+     "texto": "Sustentabilidade",
+     "href": "sustentabilidade.html"
+    }
+   ]
+  },
+  {
+   "rotulo": "Área do cliente",
+   "links": [
+    {
+     "texto": "MyFleet",
+     "href": "https://frotas.localiza.com/novomyfleet/login"
+    },
+    {
+     "texto": "App meucarro",
+     "href": "https://meucarro.localiza.com/"
+    },
+    {
+     "texto": "Perguntas frequentes",
+     "href": "https://frotas.localiza.com/ajudaempresas"
+    }
+   ]
+  },
+  {
+   "rotulo": "Fale conosco",
+   "links": [
+    {
+     "texto": "0800 979 1010",
+     "href": "tel:0800 979 1010"
+    }
+   ]
+  }
+ ],
+ "imagens_que_o_site_referencia_e_nao_existem": [
+  "https://localizafrotas-prd.azurewebsites.net/wp-content/uploads/Group-3299-1.png",
+  "https://localizafrotas-prd.azurewebsites.net/wp-content/uploads/Group-3300-1.png",
+  "https://localizafrotas-prd.azurewebsites.net/wp-content/uploads/Group-3474.png",
+  "https://localizafrotas-prd.azurewebsites.net/wp-content/uploads/Group-3475.png",
+  "https://localizafrotas-prd.azurewebsites.net/wp-content/uploads/Group-3980.png"
+ ],
+ "links_internos_fora_da_copia": [
+  "/ajudaempresas",
+  "/blog/aluguel-tradicional-x-aluguel-longo-prazo",
+  "/blog/como-reduzir-custo-por-km-frota",
+  "/blog/custo-por-km-gestao-de-frotas",
+  "/blog/dados-gestao-frotas-eficiencia-operacional",
+  "/blog/eficiencia-logistica-frota",
+  "/blog/gestao-de-frotas",
+  "/blog/o-que-e-gestao-de-frotas",
+  "/blog/personalizacao-de-frota",
+  "/blog/personalizacao-de-frotas",
+  "/blog/seguranca-na-gestao-de-frotas",
+  "/blog/seguranca-no-transito-nas-empresas",
+  "/gestao-de-frotas/belo-horizonte",
+  "/gestao-de-frotas/cuiaba",
+  "/gestao-de-frotas/curitiba",
+  "/gestao-de-frotas/palmas",
+  "/gestao-de-frotas/porto-alegre",
+  "/gestao-de-frotas/rio-de-janeiro",
+  "/gestao-de-frotas/salvador",
+  "/gestao-de-frotas/sao-paulo",
+  "/novomyfleet/login",
+  "/web-stories/como-calcular-gasolina-por-km-para-reembolso",
+  "/web-stories/contrato-de-terceirizacao",
+  "/web-stories/frota-propria-ou-terceirizada",
+  "/web-stories/indicadores-de-sustentabilidade",
+  "/web-stories/irpj",
+  "/web-stories/multas-para-carro-pj",
+  "/web-stories/planilha-modelo-de-politica-de-frotas",
+  "/web-stories/termo-de-responsabilidade-de-veiculo-da-empresa",
+  "/web-stories/vw-delivery-express"
+ ]
+}
